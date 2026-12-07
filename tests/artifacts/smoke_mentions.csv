@@ -1,0 +1,2 @@
+schema_version,doc_id,aspect_id,label,aspect_type,status,mention_id,aspect_start,aspect_end,aspect_quote,opinion_start,opinion_end,opinion_quote,opinion_span_method,opinion_span_verified,emotion,confidence,low_confidence,dominant_emotion,dominant_confidence
+1.0,smoke-ru-1,theme.economy,Экономика,theme,mentioned,m0001,0,9,Экономика,0,27,Экономика радует читателей.,sentence_context,False,joy,0.9922886455161446,False,joy,0.9922886455161446

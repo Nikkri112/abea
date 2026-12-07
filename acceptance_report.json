@@ -1,0 +1,37 @@
+{
+  "bootstrap": null,
+  "candidate": null,
+  "canonical_classes": [
+    "joy",
+    "sadness",
+    "fear",
+    "anger",
+    "surprise",
+    "disgust",
+    "neutral"
+  ],
+  "configuration": {
+    "bootstrap_iterations": 1000,
+    "max_latency_p95_ms": 60000.0,
+    "min_class_f1": 0.5,
+    "min_class_support": 1,
+    "min_macro_f1": 0.7,
+    "seed": 2027,
+    "strict_ci": false
+  },
+  "error": {
+    "code": "io_error",
+    "message": "Cannot read gold: research\\llm-judged-reserve-evaluation.md\\gold.jsonl"
+  },
+  "failed_gates": [
+    "schema_and_id_alignment"
+  ],
+  "gates": {
+    "schema_and_id_alignment": {
+      "pass": false
+    }
+  },
+  "p2": null,
+  "schema_version": "1.0",
+  "status": "FAIL"
+}

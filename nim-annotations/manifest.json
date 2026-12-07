@@ -1,0 +1,31 @@
+{
+  "agreement": "NOT_AVAILABLE",
+  "base_url": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "class_distribution": {
+    "anger": 1,
+    "disgust": 1,
+    "fear": 0,
+    "joy": 1,
+    "neutral": 53,
+    "sadness": 0,
+    "surprise": 2
+  },
+  "counts": {
+    "completed_rows": 71,
+    "input_rows": 71,
+    "resumed_rows": 33,
+    "selected_rows": 71
+  },
+  "evaluation_mode": "llm_judged",
+  "human_verification": false,
+  "input": "C:\\Users\\nikki\\Downloads\\absea\\nim-input\\annotation-blind.csv",
+  "input_sha256": "4f3c767edd219ffbd4247f0633579541111bd1df283a4bb648879df57c3c4029",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "output_sha256": {
+    "annotated.csv": "35d4bc50a55e0281f19793c91d00c55eddf2e15a1d8afa89e5bbb9627d0b4460",
+    "annotations.jsonl": "17fe31979fd6a7dd6916029701c24347ea6def23e0fd04cdbd6c08be636d9957",
+    "checkpoint.json": "57843909b9f64e0d52ed028acf23c83b91f324d3af24bda402037f4a51518802",
+    "errors.jsonl": "3c8110cb0d5e92a3ddebf4efa424ef450e9494492200885141f53819e6d68cd7",
+    "raw-responses.jsonl": "471f038146d3e821e9b610b6342f18e23f27ffa1c5894866932d44be5a461349"
+  }
+}

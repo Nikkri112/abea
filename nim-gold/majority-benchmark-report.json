@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "gold_documents": 50,
+  "prediction_documents": 50,
+  "matched_documents": 50,
+  "subsets": {
+    "aspect": {
+      "unit": "mention",
+      "exact": {
+        "support": 59,
+        "predicted": 72,
+        "tp": 59,
+        "fp": 13,
+        "fn": 0,
+        "precision": 0.8194444444444444,
+        "recall": 1.0,
+        "f1": 0.9007633587786259
+      },
+      "overlap": {
+        "support": 59,
+        "predicted": 72,
+        "tp": 59,
+        "fp": 13,
+        "fn": 0,
+        "precision": 0.8194444444444444,
+        "recall": 1.0,
+        "f1": 0.9007633587786259
+      }
+    },
+    "emotion": {
+      "unit": "aspect",
+      "support": 58,
+      "accuracy": 0.7068965517241379,
+      "macro_f1": 0.3918840579710145,
+      "per_class": {
+        "joy": {
+          "support": 1,
+          "predicted": 5,
+          "tp": 1,
+          "fp": 4,
+          "fn": 0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "f1": 0.3333333333333333
+        },
+        "sadness": {
+          "support": 0,
+          "predicted": 3,
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": "NOT_AVAILABLE",
+          "f1": 0.0
+        },
+        "fear": {
+          "support": 0,
+          "predicted": 6,
+          "tp": 0,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": "NOT_AVAILABLE",
+          "f1": 0.0
+        },
+        "anger": {
+          "support": 1,
+          "predicted": 2,
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "surprise": {
+          "support": 2,
+          "predicted": 3,
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "disgust": {
+          "support": 1,
+          "predicted": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": "NOT_AVAILABLE",
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "neutral": {
+          "support": 53,
+          "predicted": 39,
+          "tp": 38,
+          "fp": 1,
+          "fn": 15,
+          "precision": 0.9743589743589743,
+          "recall": 0.7169811320754716,
+          "f1": 0.8260869565217391
+        }
+      },
+      "ece": 0.1857444735167501,
+      "ece_support": 58,
+      "confidence_bins": [
+        {
+          "bin": 0,
+          "lower": 0.0,
+          "upper": 0.1,
+          "support": 0,
+          "accuracy": "NOT_AVAILABLE",
+          "mean_confidence": "NOT_AVAILABLE"
+        },
+        {
+          "bin": 1,
+          "lower": 0.1,
+          "upper": 0.2,
+          "support": 0,
+          "accuracy": "NOT_AVAILABLE",
+          "mean_confidence": "NOT_AVAILABLE"
+        },
+        {
+          "bin": 2,
+          "lower": 0.2,
+          "upper": 0.3,
+          "support": 0,
+          "accuracy": "NOT_AVAILABLE",
+          "mean_confidence": "NOT_AVAILABLE"
+        },
+        {
+          "bin": 3,
+          "lower": 0.3,
+          "upper": 0.4,
+          "support": 0,
+          "accuracy": "NOT_AVAILABLE",
+          "mean_confidence": "NOT_AVAILABLE"
+        },
+        {
+          "bin": 4,
+          "lower": 0.4,
+          "upper": 0.5,
+          "support": 4,
+          "accuracy": 0.75,
+          "mean_confidence": 0.4509288108243942
+        },
+        {
+          "bin": 5,
+          "lower": 0.5,
+          "upper": 0.6,
+          "support": 6,
+          "accuracy": 0.8333333333333334,
+          "mean_confidence": 0.5690688207434648
+        },
+        {
+          "bin": 6,
+          "lower": 0.6,
+          "upper": 0.7,
+          "support": 8,
+          "accuracy": 0.375,
+          "mean_confidence": 0.6673998480612283
+        },
+        {
+          "bin": 7,
+          "lower": 0.7,
+          "upper": 0.8,
+          "support": 12,
+          "accuracy": 0.75,
+          "mean_confidence": 0.7551104779699102
+        },
+        {
+          "bin": 8,
+          "lower": 0.8,
+          "upper": 0.9,
+          "support": 10,
+          "accuracy": 0.9,
+          "mean_confidence": 0.8475640262588771
+        },
+        {
+          "bin": 9,
+          "lower": 0.9,
+          "upper": 1.0,
+          "support": 18,
+          "accuracy": 0.6666666666666666,
+          "mean_confidence": 0.9481346318994385
+        }
+      ],
+      "covered": 48,
+      "coverage": 0.8275862068965517,
+      "low_confidence_support": 10,
+      "low_confidence_accuracy": 0.8
+    }
+  },
+  "latency_ms": {
+    "support": 50,
+    "p50": 965.9102500299923,
+    "p95": 3610.1408599584825
+  },
+  "aggregate": {
+    "aspect_exact_f1": 0.9007633587786259,
+    "aspect_overlap_f1": 0.9007633587786259,
+    "emotion_accuracy": 0.7068965517241379,
+    "emotion_macro_f1": 0.3918840579710145,
+    "ece": 0.1857444735167501,
+    "coverage": 0.8275862068965517,
+    "low_confidence_accuracy": 0.8,
+    "latency_p50_ms": 965.9102500299923,
+    "latency_p95_ms": 3610.1408599584825
+  }
+}

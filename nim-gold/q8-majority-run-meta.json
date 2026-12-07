@@ -1,0 +1,23 @@
+{
+  "documents": 50,
+  "inputs": {
+    "p2document": {
+      "path": "C:\\Users\\nikki\\Downloads\\absea\\nim-gold\\q8-p2-document-predictions.jsonl",
+      "sha256": "0355c9110280a7f06198eb14ca2b65851fab376ce69c2312134eea91dd15a398"
+    },
+    "p2sentence": {
+      "path": "C:\\Users\\nikki\\Downloads\\absea\\nim-gold\\q8-p2-sentence-predictions.jsonl",
+      "sha256": "533e6d536e91baa33a06d79f4c47ac324d881779991ed033b44b642cad9d0292"
+    },
+    "p3document": {
+      "path": "C:\\Users\\nikki\\Downloads\\absea\\nim-gold\\q8-p3-document-predictions.jsonl",
+      "sha256": "945d6cde0e95216a944a76a642ee9e20016c4ead80a4c8fdf5232797e3fbc885"
+    }
+  },
+  "mentioned_aspects": 71,
+  "new_inference": false,
+  "predictions_sha256": "6dc24ba2dbcffab14277ce1bac7a2a5cc8c2782160e8c582703e3b8343325fc0",
+  "stats": {
+    "majority": 71
+  }
+}

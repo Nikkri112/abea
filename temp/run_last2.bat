@@ -1,0 +1,2 @@
+cd C:\Users\nikki\Downloads\absea
+C:\Users\nikki\Downloads\absea\.venv\Scripts\python.exe tools/encoder_memory_smoke.py --model-dir "C:\Users\nikki\AppData\Local\absea-emotion\cache\models\ru-jev\526577b4d3643b6c4796f753d76b8a197d7868b7" --mode last-2 --max-length 256 --pad-to-max-length --output "C:\Users\nikki\Downloads\absea\temp\encoder-gpu-last2-smoke\results.json"

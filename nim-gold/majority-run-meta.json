@@ -1,0 +1,23 @@
+{
+  "documents": 50,
+  "inputs": {
+    "p2doc": {
+      "path": "C:\\Users\\nikki\\AppData\\Local\\absea-emotion\\cache\\seven-class-llm-judged-reserve\\p2\\predictions.jsonl",
+      "sha256": "d5994fb9490cd0f45fc39166d52f4dbbe45ef64a8dbd3d3c9ae89addce17cc2b"
+    },
+    "p2document": {
+      "path": "C:\\Users\\nikki\\Downloads\\absea\\nim-gold\\p2-document-predictions.jsonl",
+      "sha256": "ff8a3df70732214a81ad14e50d653f536495102cba82d52db03e08c6796f6607"
+    },
+    "p3document": {
+      "path": "C:\\Users\\nikki\\Downloads\\absea\\nim-gold\\p3-document-predictions.jsonl",
+      "sha256": "27cb848abdcb403478c4b2e5702a6921c849ffc16c9f9168930459ea0d01cb42"
+    }
+  },
+  "mentioned_aspects": 71,
+  "new_inference": false,
+  "predictions_sha256": "cafb200371f7c1d594f9c14c674190cf85359c939babcb09719cd8c335bbf177",
+  "stats": {
+    "majority": 71
+  }
+}

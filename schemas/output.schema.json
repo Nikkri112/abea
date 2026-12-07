@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://absea.local/schemas/output.schema.json",
+  "title": "ABSA emotion canonical aggregate v1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "document_id", "text", "language", "model", "aspects", "errors"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "document_id": {"type": "string", "minLength": 1},
+    "source": {"type": "string"},
+    "text": {"type": "string", "minLength": 1},
+    "language": {"const": "ru"},
+    "model": {"type": "string", "minLength": 1},
+    "elapsed_ms": {"type": "number", "minimum": 0},
+    "aspects": {"type": "array", "items": {"$ref": "#/$defs/aspect"}},
+    "errors": {"type": "array", "maxItems": 0}
+  },
+  "$defs": {
+    "emotion": {"enum": ["joy", "sadness", "fear", "anger", "surprise", "disgust", "neutral"]},
+    "nullableEmotion": {"enum": [null, "joy", "sadness", "fear", "anger", "surprise", "disgust", "neutral"]},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "nullableConfidence": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "span": {
+      "type": "array",
+      "prefixItems": [{"type": "integer", "minimum": 0}, {"type": "integer", "minimum": 0}],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "mention": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mention_id", "aspect_span", "aspect_quote", "opinion_span", "opinion_quote", "opinion_span_method", "opinion_span_verified", "emotion", "confidence", "low_confidence", "source"],
+      "properties": {
+        "mention_id": {"type": "string", "minLength": 1},
+        "aspect_span": {"$ref": "#/$defs/span"},
+        "aspect_quote": {"type": "string", "minLength": 1},
+        "opinion_span": {"$ref": "#/$defs/span"},
+        "opinion_quote": {"type": "string", "minLength": 1},
+        "opinion_span_method": {"const": "sentence_context"},
+        "opinion_span_verified": {"const": false},
+        "emotion": {"$ref": "#/$defs/emotion"},
+        "confidence": {"$ref": "#/$defs/confidence"},
+        "low_confidence": {"type": "boolean"},
+        "source": {"const": "systemone"}
+      }
+    },
+    "aspect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["aspect_id", "label", "aspect_type", "status", "emotion", "confidence", "low_confidence", "mentions", "dominant_emotion", "dominant_confidence", "aggregation_rule", "tie_break"],
+      "properties": {
+        "aspect_id": {"type": "string", "minLength": 1},
+        "label": {"type": "string", "minLength": 1},
+        "aspect_type": {"enum": ["entity", "theme"]},
+        "status": {"enum": ["mentioned", "not_mentioned"]},
+        "emotion": {"$ref": "#/$defs/nullableEmotion"},
+        "confidence": {"$ref": "#/$defs/nullableConfidence"},
+        "low_confidence": {"type": "boolean"},
+        "mentions": {"type": "array", "items": {"$ref": "#/$defs/mention"}},
+        "dominant_emotion": {"$ref": "#/$defs/nullableEmotion"},
+        "dominant_confidence": {"$ref": "#/$defs/nullableConfidence"},
+        "aggregation_rule": {"const": "majority"},
+        "tie_break": {"const": "count>confidence_sum>taxonomy>text_order"}
+      }
+    }
+  }
+}

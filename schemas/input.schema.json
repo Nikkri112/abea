@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://absea.local/schemas/input.schema.json",
+  "title": "ABSA emotion input item v1.0",
+  "type": "object",
+  "required": ["document_id", "text"],
+  "properties": {
+    "document_id": {"type": "string", "minLength": 1},
+    "text": {"type": "string", "minLength": 1},
+    "source": {"type": "string"},
+    "language": {"const": "ru"}
+  }
+}

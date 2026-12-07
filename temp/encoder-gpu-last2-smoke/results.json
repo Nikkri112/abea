@@ -1,0 +1,48 @@
+{
+  "status": "success",
+  "config": {
+    "mode": "last-2",
+    "batch_size": 1,
+    "sequence_length": 256,
+    "max_length": 256,
+    "padding": "max_length",
+    "dtype": "torch.float32",
+    "gradient_checkpointing": false,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "optimizer_foreach": false,
+    "seed": 89,
+    "model_dir": "C:\\Users\\nikki\\AppData\\Local\\absea-emotion\\cache\\models\\ru-jev\\526577b4d3643b6c4796f753d76b8a197d7868b7"
+  },
+  "input": {
+    "text": "В придуманном посёлке Ясный Бор библиотекарь подарил детям карту звёздного неба, и это вызвало у них восторг.",
+    "aspect": "библиотекарь",
+    "marked_text": "В придуманном посёлке Ясный Бор <aspect>библиотекарь</aspect> подарил детям карту звёздного неба, и это вызвало у них восторг.",
+    "provenance": "invented for task-89; not from a corpus"
+  },
+  "runtime": {
+    "torch": "2.8.0+cu128",
+    "torch_cuda": "12.8",
+    "transformers": "5.22.1",
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "device_capability": [
+      8,
+      9
+    ],
+    "device_total_memory_bytes": 6438780928
+  },
+  "total_parameters": 306945031,
+  "trainable_parameters": 10035463,
+  "forward_backward": true,
+  "optimizer_step": true,
+  "loss_finite_not_a_quality_metric": true,
+  "head_gradient_exists": true,
+  "peak_before_optimizer": {
+    "allocated_bytes": 1310658560,
+    "reserved_bytes": 1352663040
+  },
+  "peak_after_optimizer": {
+    "allocated_bytes": 1401956864,
+    "reserved_bytes": 1457520640
+  }
+}
